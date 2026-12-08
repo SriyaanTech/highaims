@@ -1,0 +1,5 @@
+/* Global resets shared by the site and the admin panel */
+html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+body { margin: 0; -webkit-font-smoothing: antialiased; }
+#root { min-height: 100vh; }
+.site, .admin { min-height: 100vh; }
